@@ -4,7 +4,7 @@ PlantCare AI is an image-based plant leaf classification project built with **Py
 
 The application accepts a leaf image and uses the project's existing trained CNN model to predict one of three supported disease classes. This repository preserves the original model architecture and training workflow while introducing a redesigned Streamlit interface.
 
-> **Project status:** UI redesign prepared on the `ui/plantcare-ai-redesign` branch. The updated application and dependency configuration have not yet been run on a local machine or deployment environment. Compatibility and prediction behaviour still require verification.
+> **Project status:** The PlantCare AI UI redesign is merged into the `main` branch. The updated application and dependency configuration have not yet been run on a local machine or deployment environment. Model-loading compatibility and prediction behaviour still require verification.
 
 ## Supported classes
 
