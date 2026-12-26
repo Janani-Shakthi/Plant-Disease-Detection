@@ -10,6 +10,16 @@ Upload a leaf image to receive a model-generated prediction for one of the three
 
 The application is deployed on Streamlit Community Cloud.
 
+## Application screenshots
+
+### Home and image upload
+
+![LeafLens home screen and image upload](screenshots/leaflens-homepage.webp)
+
+### Disease analysis report
+
+![LeafLens disease analysis report](screenshots/leaflens-analysis-report.webp)
+
 ## Supported disease classes
 
 | Plant | Model class | Disease label |
@@ -62,6 +72,9 @@ Plant-Disease-Detection/
 │   ├── disease.h5
 │   ├── disease.json
 │   └── disease_weights.h5
+├── screenshots/
+│   ├── leaflens-homepage.webp
+│   └── leaflens-analysis-report.webp
 ├── src/
 │   ├── datapath.py
 │   ├── logger.py
